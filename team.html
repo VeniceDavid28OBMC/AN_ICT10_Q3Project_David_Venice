@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>Team Checker</title>
+    <style>
+        body {
+            height: 100%;
+            margin: 0;
+            font-family: "Futura", sans-serif;
+            background-color: #f4f6f8;
+            color: #1f2a44;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        img {
+            display: block;
+            margin: 0 auto 20px;
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            max-width: 500px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        nav {
+            margin-bottom: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #1f2a44;
+            margin-right: 15px;
+        }
+
+        nav a.active {
+            border-bottom: 2px solid #1f2a44;
+        }
+
+        h1 {
+            font-family: "Futura";
+            text-align: center;
+            margin-bottom: 25px;
+            color: #0a4c86;
+        }
+
+        section,
+        form {
+            display: grid;
+            gap: 10px;
+            margin-bottom: 18px;
+            width: 100%;
+        }
+
+        select {
+            padding: 6px;
+            font-family: "Futura";
+            border: 1px solid #ccd2d9;
+            border-radius: 4px;
+            width: 100%;
+        }
+
+        button {
+            padding: 8px;
+            font-family: "Futura";
+            border: none;
+            border-radius: 4px;
+            background: #1f2a44;
+            color: white;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        button:hover {
+            background: #32446b;
+        }
+
+        #result {
+            margin-top: 18px;
+            padding: 14px;
+            text-align: center;
+            font-family: "Futura";
+            font-size: 22px;
+            border-radius: 6px;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <!-- School Logo -->
+        <img src="obmc.png" id="obmclogo">
+
+        <h1>OBMC Intramurals Team Checker</h1>
+
+        <nav>
+            <a href="index.html">Sign Up</a>
+            <a href="team.html" class="active">Team Checker</a>
+            <a href="playerlist.html">Players</a>
+        </nav>
+
+        <section>
+            <label><input type="checkbox" id="registration"> Registered Online</label>
+            <label><input type="checkbox" id="clearance"> Medical Clearance</label>
+        </section>
+
+        <form>
+            <label>Grade
+                <select id="grade">
+                    <option>7</option>
+                    <option>8</option>
+                    <option>9</option>
+                    <option>10</option>
+                    <option>11</option>
+                    <option>12</option>
+                </select>
+            </label>
+            <label>Section
+                <select id="section">
+                    <option>Emerald</option>
+                    <option>Ruby</option>
+                    <option>Luna</option>
+                    <option>Amorsolo</option>
+                    <option>Jose</option>
+                    <option>Tinio</option>
+                </select>
+            </label>
+            <button type="button" py-click="function">Check</button>
+        </form>
+
+        <div id="result"></div>
+
+        <img id="team-logo" style="width:150px; height:150px; border-radius:50%; margin-top:15px;">
+
+        <script type="py" src="team.py"></script>
+    </main>
+</body>
+
+</html>

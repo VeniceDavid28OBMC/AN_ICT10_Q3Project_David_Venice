@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>List of Players</title>
+    <style>
+        body {
+            font-family: "Futura", sans-serif;
+            background-color: #f4f6f8;
+            color: #1f2a44;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        main {
+            width: 100%;
+            max-width: 500px;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        nav {
+            margin-bottom: 20px;
+            width: 100%;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #1f2a44;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a.active {
+            border-bottom: 2px solid #1f2a44;
+            padding-bottom: 2px;
+        }
+
+        h1 {
+            font-family: "Futura", serif;
+            color: #0a4c86;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 10px 16px;
+            border: none;
+            border-radius: 6px;
+            background-color: #1f2a44;
+            color: white;
+            cursor: pointer;
+            font-family: "Futura", sans-serif;
+            margin-bottom: 20px;
+            width: 50%;
+        }
+
+        button:hover {
+            background-color: #32446b;
+        }
+
+        ul {        
+            padding-left: 0;
+            width: 100%;
+            list-style: none; 
+
+        }
+
+    ul li {
+            padding: 6px 0;
+            border-bottom: 1px solid #e0e0e0;
+    }
+
+        #players-list {
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <nav>
+            <a href="index.html">Sign Up</a>
+            <a href="team.html">Team Checker</a>
+            <a href="player.html" class="active">Players</a>
+        </nav>
+
+        <h1>Players</h1>
+
+        <button type="button" py-click="show_players">Show</button>
+        <ul id="players-list"></ul>
+    </main>
+
+    <script type="py" src="lists.py"></script>
+</body>
+</html>
